@@ -3,7 +3,7 @@ charset-normalizer==3.4.4
 colorclass==2.2.2
 docopt==0.6.2
 icalendar==6.3.2
-idna==3.11
+idna==3.15
 packaging==25.0
 pip-upgrader==1.4.15
 python-dateutil==2.9.0
